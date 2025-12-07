@@ -360,13 +360,3 @@ Includes:
 
 ---
 
-# ✅ Ready for Submission
-This README covers:
-- Setup  
-- API docs  
-- Architecture  
-- ERD  
-- Design Decisions  
-- ACID + Isolation Justification  
-- Double-entry Explanation  
-
